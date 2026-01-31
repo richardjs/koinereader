@@ -1,0 +1,29 @@
+.text {
+  font-size: 16pt;
+  line-height: 32pt;
+  margin: auto;
+  max-width: 30em;
+  text-align: justify;
+}
+
+.word {
+  cursor: pointer;
+}
+
+.word:hover {
+  background: #eee;
+}
+
+.wordSelected {
+  background: #eee;
+}
+
+.wordInfo {
+  background: white;
+  border: 1px solid #ddd;
+  bottom: 0px;
+  font-size: 16pt;
+  left: 0px;
+  padding: 10px;
+  position: fixed;
+}
